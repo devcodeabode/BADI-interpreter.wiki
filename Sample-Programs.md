@@ -22,7 +22,7 @@ BADI differs from bash here in that floating point numbers will be supported and
 ```bash
 set a = 5 + 2
 echo $a
-echo ${5 + 2}
+echo $(5 + 2)
 
 set b = 5 - 2
 echo $b
