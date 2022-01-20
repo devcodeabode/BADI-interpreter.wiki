@@ -15,39 +15,31 @@ Hello, World!
 
 ## Basic Arithmetic
 
-`expr` is used to indicate a standalone arithmetic expression. The result is sent to output.
-
-`let` is used to assign the value of an arithmetic expression to a variable. Nothing is sent to output without being `echo`ed out.
+`set` is used to assign the value of an arithmetic expression to a variable. Nothing is sent to output without being `echo`ed out.
 
 BADI differs from bash here in that floating point numbers will be supported and the default type. We also introduce an integer division operator.
 
 ```bash
-expr 5 + 2
-let a = 5 + 2
+set a = 5 + 2
 echo $a
+echo ${5 + 2}
 
-expr 5 - 2
-let b = 5 - 2
+set b = 5 - 2
 echo $b
 
-expr 5 * 2
-let c = 5 * 2
+set c = 5 * 2
 echo $c
 
-expr 5 / 2
-let d = 5 / 2
+set d = 5 / 2
 echo $d
 
-expr 5 // 2
-let e = 5 // 2
+set e = 5 // 2
 echo $e
 
-expr 5 % 2
-let f = 5 % 2
+set f = 5 % 2
 echo $f
 
-expr 5 ** 2
-let g = 5 ** 2
+set g = 5 ** 2
 echo $g
 ```
 
@@ -56,16 +48,10 @@ Output:
 7
 7
 5
-5
-10
 10
 2.5
-2.5
-2
 2
 1
-1
-25
 25
 ```
 
