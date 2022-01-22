@@ -5,8 +5,6 @@ To install in VS Code, open the Command Pallette (CTRL + P on Windows/Linux, SHI
 ```
 ext install esbenp.prettier-vscode
 ```
-Sh
-
 The workspace settings present in our repository will automatically set prettier as the code formatter and enable formatting on save.
 
 # 1 Formatting
