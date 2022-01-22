@@ -74,6 +74,11 @@ for k in {7..10..2}
 do
   echo $k
 done
+
+for l in {11..17..3}
+do
+  echo $l
+done
 ```
 
 Output:
@@ -86,6 +91,9 @@ Output:
 6
 7
 9
+11
+14
+17
 ```
 
 # While Loop
@@ -93,11 +101,11 @@ Output:
 BADI supports just one form of `while` loop. Modifications to the loop variable must be made in the loop body. Note that there are subtle syntactical differences between BADI and bash in the loop condition.
 
 ```bash
-x=1
+set x = 1
 while $x <= 5
 do
   echo $x
-  let x = $x + 1
+  set x = $x + 1
 done
 echo "X is $x"
 ```
