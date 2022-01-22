@@ -272,11 +272,22 @@ if(0 === true)
 # 2 Language Features
 ## 2.1 Use const and let
 
-Declare all local variables with either const or let. Use const by default, unless a variable needs to be reassigned. The var keyword must not be used.
+Declare all local variables with either `const` or `let`. Use `const` by default, unless a variable needs to be reassigned. The `var` keyword must not be used.
 
 ## 2.2 One variable per declaration
 
-Every local variable declaration declares only one variable: declarations such as `let a = 1, b = 2;` are not used.
+Every local variable declaration declares only one variable.
+
+Example:
+```js
+let a = 1;
+let b = 2;
+```
+
+Disallowed: 
+```js
+let a = 1, b = 2;
+```
 
 ## 2.3 Declared when needed, initialized as soon as possible
 
@@ -326,7 +337,7 @@ ${a} / ${b} = ${a / b}`;
 ```
 
 ## 2.6 Loops
-When possible use `map` or `for (const n of arr)` over while loops and index-based for loops (`for (let i = 0; i < x; ++i)`)
+When possible use, `map` or `for..of` instead of while loops and index-based for loops. The latter loops are permissible when `map` or `for..of` cannot accomplish the necessary task.
 
 # 3 Documentation
 ## 3.1 Classes
