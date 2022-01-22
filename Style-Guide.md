@@ -293,7 +293,7 @@ const myFunc = (foo) => {
 
 const myOtherFunc = (x, y) => x + y; 
 ```
-Discouraged:
+Also permitted:
 ```js
 function myFunc(foo) {
   return foo + 'bar';
