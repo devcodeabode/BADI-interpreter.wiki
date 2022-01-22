@@ -200,15 +200,15 @@ switch (animal) {
 }
 ```
 
-## 1.8 Semicolons are required
+## 1.9 Semicolons are required
 
 Every statement must be terminated with a semicolon. Relying on automatic semicolon insertion is forbidden.
 
-## 1.9 Column limit: 80
+## 1.10 Column limit: 80
 
 JavaScript code has a column limit of 80 characters. Except lines where obeying the column limit is not possible or would hinder discoverability.
 
-##  1.10 Where to break
+##  1.11 Where to break
 
 The prime directive of line-wrapping is: prefer to break at a higher syntactic level.
 
@@ -231,7 +231,7 @@ Operators are wrapped as follows:
 2. A method or constructor name stays attached to the open parenthesis (() that follows it.
 3. A comma (,) stays attached to the token that precedes it.
 
-## 1.11 Comments
+## 1.12 Comments
 All comments must have a space between the commented text and the comment operator. Additionally, for any comments which occur at the end of a line of code, there must be a space present between the last character of the line and the comment.
 
 Example:
@@ -257,7 +257,7 @@ Disallowed:
 const apples = "Are yummy";//This is evil
 ```
 
-## 1.12 Control structures
+## 1.13 Control structures
 A space must be inserted between a control structure term and its following parenthesis
 
 Example:
