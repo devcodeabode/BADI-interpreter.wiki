@@ -232,7 +232,7 @@ Operators are wrapped as follows:
 3. A comma (,) stays attached to the token that precedes it.
 
 ## 1.11 Comments
-All comments must have a space between the commented text and the comment operator.
+All comments must have a space between the commented text and the comment operator. Additionally, for any comments which occur at the end of a line of code, there must be a space present between the last character of the line and the comment.
 
 Example:
 ```js
@@ -242,6 +242,8 @@ Example:
  * This is
  * also allowed
  */
+
+const apples = "Are yummy"; // This is a given
 ```
 Disallowed:
 ```js
@@ -251,6 +253,8 @@ Disallowed:
  *This is
  *not okay
  */
+
+const apples = "Are yummy";//This is evil
 ```
 
 ## 1.12 Control structures
