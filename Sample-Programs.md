@@ -1,6 +1,6 @@
 These are some sample programs for BADI. They'll eventually be moved into automated testing, proper documentation, and what not.
 
-## Hello, World
+# Hello, World
 
 `echo` is used to send output.
 
@@ -13,7 +13,7 @@ Output:
 Hello, World!
 ```
 
-## Basic Arithmetic
+# Basic Arithmetic
 
 `set` is used to assign the value of an arithmetic expression to a variable. Nothing is sent to output without being `echo`ed out.
 
@@ -55,7 +55,7 @@ Output:
 25
 ```
 
-## For Loops
+# For Loops
 
 Like bash, BADI supports a few basic types of `for` loops. Indentation does not matter for the interpreter, and is only for ease of reading.
 
@@ -88,7 +88,7 @@ Output:
 9
 ```
 
-## While Loop
+# While Loop
 
 BADI supports just one form of `while` loop. Modifications to the loop variable must be made in the loop body. Note that there are subtle syntactical differences between BADI and bash in the loop condition.
 
@@ -112,7 +112,7 @@ Output:
 X is 6
 ```
 
-## Functions
+# Functions
 
 Unlike bash, BADI has only one function syntax, using the `function` reserved word. Parameters passed are accessible through special numbered variables, starting at `$1`. `$0` is reserved for future use. Use `$#` to get the number of arguments passed.
 
