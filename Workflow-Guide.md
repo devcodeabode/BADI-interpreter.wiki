@@ -1,0 +1,69 @@
+NOTE: This document is still a work in progress.
+
+# Project Tracking
+
+## Status Definitions
+- `Idea`:
+- `Accepted/To-Do`:
+- `On Hold`:
+- `In Progress`:
+- `Needs Review`:
+- `Reviewed`:
+- `Merged / To Be Released`:
+- `Released / Announced`:
+- `Won't Do`:
+
+## Issues
+Any work requested to be done on the codebase must first be filed as an issue.
+
+### Where to File Issues
+
+### Dependencies Must Be Documented
+If an Issue depends on another Issue being worked, indicate so in the description or a comment. Include a link to the other Issue. Then, apply a `blocked` label to the blocked Issue.
+
+### Assign Issues When Working
+Assign an issue to yourself before you begin working it. If you see an accepted Issue assigned to someone else, reach out to them before grabbing it to work. Project Leads may assign issues to specific people to work.
+
+### When to Move Issues Between Statuses
+- Only Project Leads may move an Issue out of the `Idea` status or into the `Won't Do` status.
+
+## PRs
+
+### PRs Required
+All code to be included in the main branch must go through a Pull Request first. This applies to Project Leads as well.
+
+### Reviews Required
+At least one person other than the pull request filer must review and approve the PR. The filer may request a specific person to review. Reviews become invalidated if another commit is pushed after the review is submitted.
+
+### Status Checks Required
+Any requisite status checks, such as passing automated tests, are required to pass before a PR can be merged.
+
+# Git Conventions
+
+## Branch Names
+When possible, start your branch name with the issue number if that issue is in the same repository as the code you're working on, e.g. `#2-an-issue`. Should the issue and code be in separate repositories, do not start with an issue number to avoid erroneous linking to issues.
+
+Branch names should always be descriptive of what feature is being worked on.
+
+## Commit Messages
+When possible, start your commit message with the issue number if that issue is in the same repository as the code you're working on, e.g. `#2: Did a Thing`. Should the issue and code be in separate repositories, do not start with an issue number to avoid erroneous linking to issues.
+
+Commit messages should always be a short, descriptive summary of what was committed. If you need a longer explanation, use the body.
+
+# Logging
+
+## Never Use `console.log`
+`console.log` (and related functions) should not appear in committed code ready for production.
+
+## Use winston for Logging
+The winston library should be used for logging purposes. Ideally, only one winston logger will exist for a given project.
+
+## Logging Levels
+Level | Function Call | Meaning
+---|---|---
+Error|`logger.error(message)`|Something definitely went wrong with the codebase.
+Warning|`logger.warn(message)`|Something went wrong. It might be user error, might be something wrong in the code, or might not be a real issue.
+Info|`logger.info(message)`|Something went wrong, but it was user error and didn't actually break anything.
+Verbose|`logger.log("verbose", message)`|Info, but longer.
+Debug|`logger.log("debug", message)`|This is only really useful if you're actively developing.
+Silly|`logger.log("silly", message)`|You wanted someone to maybe eventually see this, but they probably won't ever.
