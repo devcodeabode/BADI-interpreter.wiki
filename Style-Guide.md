@@ -1,3 +1,5 @@
+Preface: While working on BADI, you must use the vscode prettier extension, which will correct any faults not mentioned below
+
 # 1 Formatting
 ## 1.1 Braces
 Braces are required for all control structures (i.e. if, else, for, do, while, as well as any others), unless the body contains only a single statement. The first statement of a non-empty block must begin on its own line.
