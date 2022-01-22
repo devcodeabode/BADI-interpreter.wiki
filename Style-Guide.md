@@ -337,3 +337,6 @@ Every function must have a JSDoc explaining what it does, the types of each argu
 
 ## 3.3 Architectural Constructs
 Architectural constructs, the major parts of the overlying program (i.e. tokenizer, parser, file manager) must be documented in the BADI wiki. This documentation should include: what the construct does, what parts make up the construct, and any other information that may prove valuable to future developers.
+
+## 3.4 End User Documentation
+Any documentation for the end user of BADI should be documented in the `badi-bot.github.io` documentation section. Repository wikis are reserved for documentation only relevant to developers working on the BADI codebase.
