@@ -20,7 +20,7 @@ if (someVeryLongCondition()) { doSomething();
 for (let i = 0; i < foo.length; i++) bar(foo[i]);
 ```
 
-Exception: A simple if statement that can fit entirely on a single line with no wrapping may be kept on a single line with no braces when it improves readability.
+Exception: A simple if statement that can fit entirely on a single line with no wrapping may be kept on a single line with no braces when it improves readability. However, it is still encouraged to include braces for maintainability.
 
 ```js
 if (shortCondition()) foo();
