@@ -3,15 +3,15 @@ NOTE: This document is still a work in progress.
 # Project Tracking
 
 ## Status Definitions
-- `Idea`:
-- `Accepted/To-Do`:
-- `On Hold`:
-- `In Progress`:
-- `Needs Review`:
-- `Reviewed`:
-- `Merged / To Be Released`:
-- `Released / Announced`:
-- `Won't Do`:
+- `Idea`: New issues go here automatically. They'll either be accepted and put in the queue or denied. **Please do not start work on these Issues until they are accepted.** Only Project Leads may accept Issues.
+- `Accepted/To-Do`: The queue (in no particular order) of accepted issues.
+- `On Hold`: Someone started working on it, but something else came up. This may be due to a dependency, waiting on information, or something more important came up. **Please comment with a reason why the issue is being put on hold when you do so.**
+- `In Progress`: Someone's working on it now.
+- `Needs Review`: Code is done, but a peer needs to review the work. New or Reopened PRs go here automatically.
+- `Reviewed`: The code passed peer review, but isn't merged into `main` yet. PRs with a passing review go here automatically.
+- `Merged / To Be Released`: The code has been merged into `main`, but not officially announced or released yet. Merged PRs go here automatically.
+- `Released / Announced`: These changes have been added to the appropriate changelog and are live on any instances of BADI we maintain.
+- `Won't Do`: These will not be worked. Only Project Leads may move Issues here. PRs closed with unmerged commits should be moved here.
 
 ## Issues
 Any work requested to be done on the codebase must first be filed as an issue.
