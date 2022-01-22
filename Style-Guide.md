@@ -318,4 +318,4 @@ ${a} / ${b} = ${a / b}`;
 ```
 
 ## 2.6 Loops
-When possible use `map` or `for (const n of arr)` over while loops and traditional for loops (`for (let i = 0; i < x; ++i)`)
+When possible use `map` or `for (const n of arr)` over while loops and index-based for loops (`for (let i = 0; i < x; ++i)`)
