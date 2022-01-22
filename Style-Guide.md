@@ -304,7 +304,7 @@ function myfunc(foo) {
 };
 
 someOtherFunction('a', (b) => {
-  return b + 5
+  return b + 5;
 });
 ```
 Also permitted:
