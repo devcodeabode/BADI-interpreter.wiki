@@ -283,7 +283,7 @@ Every local variable declaration declares only one variable: declarations such a
 Local variables are not habitually declared at the start of their containing block or block-like construct. Instead, local variables are declared close to the point they are first used (within reason), to minimize their scope.
 
 ## 2.4 Functions
-All functions, must be declared as arrow functions. The keyword `function` is strictly forbidden.
+It is recommended that all functions be declared as arrow functions.
 Example:
 ```js
 const myFunc = (foo) => {
@@ -293,7 +293,7 @@ const myFunc = (foo) => {
 
 const myOtherFunc = (x, y) => x + y; 
 ```
-Disallowed:
+Discouraged:
 ```js
 function myFunc(foo) {
   return foo + 'bar';
