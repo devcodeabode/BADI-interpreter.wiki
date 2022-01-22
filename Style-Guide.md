@@ -308,7 +308,7 @@ If a template literal spans multiple lines, it does not need to follow the inden
 
 Example:
 ```js
-function arithmetic(a, b) {
+const arithmetic = (a, b) => {
   return `Here is a table of arithmetic operations:
 ${a} + ${b} = ${a + b}
 ${a} - ${b} = ${a - b}
@@ -319,3 +319,13 @@ ${a} / ${b} = ${a / b}`;
 
 ## 2.6 Loops
 When possible use `map` or `for (const n of arr)` over while loops and index-based for loops (`for (let i = 0; i < x; ++i)`)
+
+# 3 Documentation
+## 3.1 Classes
+Every class must have a JSDoc explaining what the class is for. All methods within the class also require a JSDoc explaining what the method does, the types of each argument, as well as what each argument is.
+
+## 3.2 Functions
+Every function must have a JSDoc explaining what it does, the types of each argument, and what each argument is.
+
+## 3.3 Architectural Constructs
+Architectural constructs, the major parts of the overlying program (i.e. tokenizer, parser, file manager) must be documented in the BADI wiki. This documentation should include: what the construct does, what parts make up the construct, and any other information that may prove valuable to future developers.
