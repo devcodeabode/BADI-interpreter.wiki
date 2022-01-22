@@ -1,4 +1,13 @@
-Preface: While working on BADI, you must use the vscode prettier extension, which will correct any faults not mentioned below
+# Preface: 
+We use prettier for formatting code. Our settings are present in package.json: the defaults. Please also format your code using this tool before submitting a PR. Note that some of our files may not be formatted with prettier currently, but will be formatted when they’re next edited.
+
+To install in VS Code, open the Command Pallette (CTRL + P on Windows/Linux, SHIFT + CMD + P on Mac), then enter
+```
+ext install esbenp.prettier-vscode
+```
+Sh
+
+The workspace settings present in our repository will automatically set prettier as the code formatter and enable formatting on save.
 
 # 1 Formatting
 ## 1.1 Braces
@@ -72,7 +81,7 @@ try {
 
 ## 1.4 Block indentation: +2 spaces
 
-Each time a new block or block-like construct is opened, the indent increases by two spaces. When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block.
+Each time a new block or block-like construct is opened, the indent increases by two spaces. When the block ends, the indent returns to the previous indent level. The indent level applies to both code and comments throughout the block. The tab character, for the purposes of indentation, is expressly forbidden
 
 ## 1.5 Array literals: optionally "block-like"
 
