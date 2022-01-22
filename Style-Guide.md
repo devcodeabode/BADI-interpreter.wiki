@@ -283,21 +283,29 @@ Every local variable declaration declares only one variable: declarations such a
 Local variables are not habitually declared at the start of their containing block or block-like construct. Instead, local variables are declared close to the point they are first used (within reason), to minimize their scope.
 
 ## 2.4 Functions
-It is recommended that all functions be declared as arrow functions.
+Both standard function syntax and arrow function syntax are permissible in any situation. However, it is recommended to use standard function syntax when declaring standalone functions, and arrow function syntax when declaring anonymous functions.
+
 Example:
 ```js
-const myFunc = (foo) => {
+function myfunc(foo) {
   const bar = 4;
   return foo + bar;
 };
 
-const myOtherFunc = (x, y) => x + y; 
+someOtherFunction('a', (b) => {
+  return b + 5
+});
 ```
 Also permitted:
 ```js
-function myFunc(foo) {
-  return foo + 'bar';
+const myfunc = (foo) => {
+  const bar = 4;
+  return foo + bar;
 }
+
+someOtherFunction('a', function(b) {
+  return b + 5;
+});
 ```
 
 ## 2.5 Template literals
