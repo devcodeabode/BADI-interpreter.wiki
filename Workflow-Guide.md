@@ -38,6 +38,9 @@ At least one person other than the pull request filer must review and approve th
 ### Status Checks Required
 Any requisite status checks, such as passing automated tests, are required to pass before a PR can be merged.
 
+### Pressing the Green Merge Button
+The PR filer shall have the honor of pressing the big green Merge button when all checks and reviews have passed.
+
 # Git Conventions
 
 ## Branch Names
