@@ -270,6 +270,21 @@ Disallowed:
 if(0 === true)
 ```
 
+## 1.14 Readability vs Terseness
+When given an option between a short one-liner and a more readable multi-line statement, opt for the more readable statement.
+
+Bad:
+```js
+a != b && doThis();
+```
+
+Good:
+```js
+if (a != b) {
+  doThis();
+}
+```
+
 # 2 Language Features
 ## 2.1 Use const and let
 
