@@ -55,6 +55,23 @@ Output:
 25
 ```
 
+# Conditionals
+
+BADI follows the same syntax as standard bash for conditional statements. However, we use standard JavaScript-style comparison operators in all situations. Indentation does not matter.
+
+```bash
+
+if 1 == 2
+then
+   echo "Insanity"
+elif 2 == 3
+then
+  echo "Also Instanity"
+else
+  echo "The universe is correct."
+fi
+```
+
 # For Loops
 
 Like bash, BADI supports a few basic types of `for` loops. Indentation does not matter for the interpreter, and is only for ease of reading.
