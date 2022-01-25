@@ -141,7 +141,7 @@ X is 6
 
 Unlike bash, BADI has only one function syntax, using the `function` reserved word. Parameters passed are accessible through special numbered variables, starting at `$1`. `$0` is reserved for future use. Use `$#` to get the number of arguments passed.
 
-```
+```bash
 function hello {
   echo "Hello $1"
   echo "Got $# args"
