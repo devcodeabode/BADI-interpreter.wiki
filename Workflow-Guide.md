@@ -1,4 +1,4 @@
-NOTE: This document is still a work in progress.
+NOTE: This document is subject to periodic updates.
 
 # Project Tracking
 
