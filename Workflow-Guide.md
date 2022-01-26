@@ -14,7 +14,7 @@ NOTE: This document is subject to periodic updates.
 - `Won't Do`: These will not be worked. Only Project Leads may move Issues here. PRs closed with unmerged commits should be moved here.
 
 ## Tags
-Only Project Leads can add the `High Priority`, `Admin Request`, or `blocked` tags. Any other tag can be added by any contributor. Some are automatically assigned as part of Issue and PR templates.
+Only Project Leads can add tags above and beyond what is set by the Issue and PR templates.
 
 ## Issues
 Any work requested to be done on the codebase must first be filed as an issue.
