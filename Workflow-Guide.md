@@ -17,6 +17,9 @@ NOTE: This document is still a work in progress.
 Any work requested to be done on the codebase must first be filed as an issue.
 
 ### Where to File Issues
+Please file issues to the correct repository. For example, issues regarding documentation on the website should be filed to that repo, not the interpreter repo.
+
+If you have a question about where an issue should go, please ask. We can also transfer the issue to another repo if it's accidentally filed to the wrong one.
 
 ### Dependencies Must Be Documented
 If an Issue depends on another Issue being worked, indicate so in the description or a comment. Include a link to the other Issue. Then, apply a `blocked` label to the blocked Issue.
