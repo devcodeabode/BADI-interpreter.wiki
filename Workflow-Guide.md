@@ -16,6 +16,9 @@ NOTE: This document is subject to periodic updates.
 ## Labels
 Only Project Leads can add labels above and beyond what is set by the Issue and PR templates.
 
+## Milestones
+Only Project Leads should create and add Issues/PRs to milestones.
+
 ## Issues
 Any work requested to be done on the codebase must first be filed as an issue.
 
