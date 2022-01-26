@@ -59,6 +59,9 @@ When possible, start your commit message with the issue number if that issue is 
 
 Commit messages should always be a short, descriptive summary of what was committed. If you need a longer explanation, use the body.
 
+## Deleting Branches
+Do not immediately delete branches once a PR is merged. Project Leads will periodically audit the branches for those merged and deemed not necessary anymore.
+
 # Logging
 
 ## Never Use `console.log`
