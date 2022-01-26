@@ -29,6 +29,9 @@ Assign an issue to yourself before you begin working it. If you see an accepted 
 
 ### When to Move Issues Between Statuses
 - Only Project Leads may move an Issue out of the `Idea` status or into the `Won't Do` status.
+- All contributors should move issues to `In Progress`, `On Hold`, and `Needs Review` as appropriate.
+- Reviewers should move the corresponding issue to `Reviewed` once the attached PR passes review, or to `On Hold` if the attached PR needs changes. This will be automated as soon as GitHub allows.
+- The PR Filer should move attached issues to `Merged/To Be Released` once the attached PR is merged.
 
 ## PRs
 
