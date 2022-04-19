@@ -85,3 +85,25 @@ Info|`logger.info(message)`|Something went wrong, but it was user error and didn
 Verbose|`logger.log("verbose", message)`|Info, but longer.
 Debug|`logger.log("debug", message)`|This is only really useful if you're actively developing.
 Silly|`logger.log("silly", message)`|You wanted someone to maybe eventually see this, but they probably won't ever.
+
+# Communication Guidelines
+
+## Use Threads for Related Conversation
+When engaging in a conversation about one distinct topic / bug / idea, reply in a thread. This helps keep communication organized and contained.
+
+## Mention Sparingly
+
+### @everyone / @here / @role
+Only use these mentions (if permissions allow) when it is imperative that everyone knows about something. This is fairly rare.
+
+### @user
+Only mention a particular user when they are directly affected, or their opinion/knowledge is expressly requested in a conversation, especially when in a threaded conversation.
+
+## Mute Channels Selectively
+You should not mute the entire server at once.
+
+### Channel Types OK to Mute
+Log channels and miscellaneous discussion channels (e.g. `#memes`) are okay to mute at your discretion.
+
+### Channel Types Not OK to Mute
+Development channels and overall announcement channels should never be muted.
