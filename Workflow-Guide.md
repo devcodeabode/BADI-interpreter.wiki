@@ -14,7 +14,7 @@ NOTE: This document is subject to periodic updates.
 - `Won't Do`: These will not be worked. Only Project Leads may move Issues here. PRs closed with unmerged commits should be moved here.
 
 ## Labels
-Only Project Leads can add labels above and beyond what is set by the Issue and PR templates.
+Only Project Leads can add labels above and beyond what is set by the Issue and PR templates, with the exception of a Blocked label (see below).
 
 ## Milestones
 Only Project Leads should create and add Issues/PRs to milestones.
