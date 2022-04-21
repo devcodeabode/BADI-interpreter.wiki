@@ -68,24 +68,6 @@ Commit messages should always be a short, descriptive summary of what was commit
 ## Deleting Branches
 Do not immediately delete branches once a PR is merged. Project Leads will periodically audit the branches for those merged and deemed not necessary anymore.
 
-# Logging
-
-## Never Use `console.log`
-`console.log` (and related functions) should not appear in committed code ready for production.
-
-## Use winston for Logging
-The winston library should be used for logging purposes. Ideally, only one winston logger will exist for a given project.
-
-## Logging Levels
-Level | Function Call | Meaning
----|---|---
-Error|`logger.error(message)`|Something definitely went wrong with the codebase.
-Warning|`logger.warn(message)`|Something went wrong. It might be user error, might be something wrong in the code, or might not be a real issue.
-Info|`logger.info(message)`|Something went wrong, but it was user error and didn't actually break anything.
-Verbose|`logger.log("verbose", message)`|Info, but longer.
-Debug|`logger.log("debug", message)`|This is only really useful if you're actively developing.
-Silly|`logger.log("silly", message)`|You wanted someone to maybe eventually see this, but they probably won't ever.
-
 # Communication Guidelines
 
 ## Use Threads for Related Conversation
