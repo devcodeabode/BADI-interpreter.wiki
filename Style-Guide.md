@@ -367,3 +367,21 @@ Architectural constructs, the major parts of the overlying program (i.e. tokeniz
 
 ## 3.4 End User Documentation
 Any documentation for the end user should be documented via the `devcodeabode.github.io` website. Repository wikis are reserved for documentation only relevant to developers working on the codebase.
+
+# 4 Logging
+
+## 4.1 Never Use `console.log`
+`console.log` (and related functions) should not appear in committed code ready for production.
+
+## 4.2 Use winston for Logging
+The winston library should be used for logging purposes. Ideally, only one winston logger will exist for a given project.
+
+## 4.3 Logging Levels
+Level | Function Call | Meaning
+---|---|---
+Error|`logger.error(message)`|Something definitely went wrong with the codebase.
+Warning|`logger.warn(message)`|Something went wrong. It might be user error, might be something wrong in the code, or might not be a real issue.
+Info|`logger.info(message)`|Something went wrong, but it was user error and didn't actually break anything.
+Verbose|`logger.log("verbose", message)`|Info, but longer.
+Debug|`logger.log("debug", message)`|This is only really useful if you're actively developing.
+Silly|`logger.log("silly", message)`|You wanted someone to maybe eventually see this, but they probably won't ever.
